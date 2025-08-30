@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de HTML e css</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <nav>
+        <h2>Guia Rápido</h2>
+        <ul>
+          <li><a href="#html-tags">Tags HTML</a></li>
+          <li><a href="#css-layouts">Layouts CSS</a></li>
+        </ul>
+      </nav>
+      <!-- Contéudo -->
+      <main>
+        <section id="html-tags">
+          <h2>Principais Tags HTML</h2>
+          <p>O HTML possui várias tags importantes. Aqui estão Algumas: </p>
+          <ul>
+            <li><code>&lt;h1&gt;...&lt;/h1&gt;</code>Títulos, do <code> h1</code> ao<code> h6</code>.</li>
+            <li><code>&lt;p&gt;</code> - Parágrafos de texto.</li>
+            <li><code>&lt;a href="url"&gt;</code> - Links.</li>
+            <li><code>&lt;img src="imagem.jpg"&gt;</code> - Imagens.</li>
+            <li><code>&lt;ul"&gt;&lt;li"&gt;</code> - Listas não ordenadas.</li>
+            <li><code>&lt;ol"&gt;&lt;li"&gt;</code> - Listas ordenadas.</li>
+            <li><code>&lt;table&gt;</code> - Tabelas.</li>
+            <li><code>&lt;form&gt;</code> - Formulários.</li>
+            <li><code>&lt;div&gt;</code> - Containers genéricos.</li>
+            <li><code>&lt;span&gt;</code> - Container inline.</li>
+          </ul>
+        </section>
+        <section id="css-layouts">
+          <h2>Principaus Layouts em CSS</h2>
+          <p>com CSS você pode organizar os elementos de diferentes formas:</p>
+          <ul>
+            <li><b>Box Model</b> - Toda tag é uma caixa com <code>margin</code>,
+            <code>border</code>, <code>padding</code> e <code>content</code>.</li>
+            <li><b>Flexbox</b> - Permite criar layouts flexíveis em linha ou coluna.</li>
+            <li><b>CSS Grid</b> - Layout baseado em grades bidimensionais.</li>
+            <li><b>Position</b> - Define a posição (static, relative, absolute, fixed, sticky).</li>
+            <li><b>Float</b> - Método antigo de alinhar elementos</li>
+          </ul>
+          <h3>Exemplo Flexbox:</h3>
+          <pre>
+            .container {
+              display: flex;
+              justify-content: space-between;
+              align-items:center;
+            }
+          </pre>
+          
+          <h3>Exemplo Grid:</h3>
+          <pre>
+          .container{
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap:10px;
+          }
+          </pre>
+        </section>
+      </main>
+  </body>
+</html>
